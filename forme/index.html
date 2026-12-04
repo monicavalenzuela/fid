@@ -3,66 +3,307 @@
 <head>
     <meta charset="utf-8">
     <title>Form&eacute; Beauty Studio</title>
+    <style>
+     .header {
+  position: relative;
+  margin-bottom: 28px;
+  aspect-ratio: 1067 / 800;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("forme-intro-background.webp");
+  background-size: cover; 
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.30;
+  z-index: 0;
+ }
+
+.header > * {
+  position: relative;
+  z-index: 1;
+}
+      .welcome {
+  text-align: left;
+  font-family: "Montserrat", sans-serif;
+  font-size: 2rem;
+  font-weight: 300;
+  margin: 30px 0 0 15%;
+  border: none;
+}
+
+.welcome span {
+  font-size: 1rem;
+  font-weight: 300;
+  text-transform: lowercase;
+}
+
+.studio-name {
+  text-align: center;
+  margin: 35px 0 25px;
+}
+
+.studio-name h2 {
+  text-align: center;
+  width: 100%;
+  font-family: "Sabrina", cursive;
+  font-size: 4rem;
+  font-weight: normal;
+  letter-spacing: 0.02em;
+  margin: 0;
+
+}
+
+.studio-name p { 
+  text-align: center;
+  width: 100%;
+  font-family: "Montserrat", sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  letter-spacing: 0.3em;
+  margin: 0 auto;
+}
+body {
+  background-color: rgb(244, 235, 214);
+  margin: 0 10%;
+  font-family: "montserrat", sans-serif;
+  font-weight: 400;
+  color: #3b2416;
+  text-align: center;
+}
+p {
+  max-width: 850px;
+  margin: 25px auto;
+  line-height: 1.7;
+}
+
+.services {
+  
+  list-style: none;
+  padding: 0;
+  margin: 20px auto 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.services li {
+  padding: 0 15px;
+  border-right: 1px solid #c9a940;
+}
+
+.services li:last-child {
+  border-right: none; 
+
+}
+.services a,
+.service-description h3 a {
+  color: #3b2416;
+  text-decoration: none;
+}
+.services a:hover,
+.service-description h3 a:hover {
+  color: #C49A94;
+  text-decoration: underline;
+}
+.service-gallery {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-top: 30px;
+  
+}
+.service-item:nth-child(even) {
+  align-self: flex-end;
+  flex-direction: row-reverse;
+}
+.service-gallery a:nth-child(odd) {
+  align-self: flex-start;
+}
+.service-item {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  max-width: 650px; width: 100%;
+}
+
+.service-description {
+  text-align: left;
+  flex: 1;
+  
+}
+footer {
+}
+
+footer h3 {
+  font-family: "Cormorant Garamond", serif;
+  font-style: italic;
+  letter-spacing: 0.1em;
+  font-size: 1.5rem; color:#C49A94;
+}
+
+.social-links {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 0 auto;
+}
+
+.social-links li {
+  display: flex;
+  align-items: center;
+}
+
+.social-links img {
+  width: 32px;
+  height: 32px;
+}
+
+.social-links a {
+  color: #3b2416;
+  text-decoration: none;
+}
+
+.google-link {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+  </style>
 </head>
-
 <body>
-    <h1>Welcome to Form&eacute;</h1>
-    <p> I'm a hairstylist with over 28 years of experience, and I believe great hair should enhance your natural features and reflect your personal style. My background as a former Redken educator and Redken Certified Hair Colorist continues to influence my approach to hair design, technique, and continued growth as an artist. I enjoy working across all aspects of hair, from thoughtful haircuts and dimensional color to styling that feels modern, balanced, and effortless. My approach is always intentional, with an emphasis on movement, versatility, and a polished finish. I believe healthy hair and preserving its integrity are essential to beautiful, lasting results. I take the time to understand each client's goals and create a look that feels authentic to them. My goal is for every client to leave feeling confident, cared for, and like the best version of themselves.</p>
+<header class="header">
 
+<h1 class="welcome">WELCOME <span>to</span></h1>
+
+<div class="studio-name">
+  <h2>Form&eacute;</h2>
+  <p>BEAUTY STUDIO</p>
+</div>
+
+
+    <p> I'm a hairstylist with over 28 years of experience, and I believe great hair should enhance your natural features and reflect your personal style. My background as a former Redken educator and Redken Certified Hair Colorist continues to influence my approach to hair design, technique, and continued growth as an artist. I enjoy working across all aspects of hair, from thoughtful haircuts and dimensional color to styling that feels modern, balanced, and effortless. My approach is always intentional, with an emphasis on movement, versatility, and a polished finish. I believe healthy hair and preserving its integrity are essential to beautiful, lasting results. I take the time to understand each client's goals and create a look that feels authentic to them. My goal is for every client to leave feeling confident, cared for, and like the best version of themselves.</p>
+</header> 
 <h2>Services</h2>
-<ul>    
-<li>Haircuts</li>
-<li>Custom Color</li>
-<li>Texture Perms</li>
-<li>Event Styling</li>
-<li>Hair Analysis</li>
-<li>Facial Waxing</li>
+<ul class="services">
+  <li><a href="haircuts.html">Haircuts</a></li>
+  <li><a href="customcolor.html">Custom Color</a></li>
+  <li><a href="textureperms.html">Texture Perms</a></li>
+  <li><a href="eventstyle.html">Event Styling</a></li>
+  <li><a href="hairanalysis.html">Hair Analysis</a></li>
+  <li>Facial Waxing</li>
 </ul>
+<div class="service-gallery">
+<div class="service-item">
+
 <a href="haircuts.html">
   <picture>
     <source srcset="images/layered-haircut-thumbnail.webp" type="image/webp">
     <img src="images/layered-haircut-thumbnail.jpg" alt="layered women's haircut" width="200" height="200">
   </picture>
-</a><br>
+</a>
+<div class="service-description">
+    <h3><a href="haircuts.html">Haircuts</a></h3>
+    <p>Precision haircuts designed to complement your features and personal style.</p>
+  </div>
 
-<a href="customcolor.html">
-  <picture>
-    <source srcset="images/dimensional-golden-copper-thumbnail.webp" type="image/webp">
-    <img src="images/dimensional-golden-copper-thumbnail.jpg" alt="dimensional golden copper hair color" width="200" height="200">
-  </picture>
-</a><br>
+</div>
 
-<a href="textureperms.html">
-  <picture>
-    <source srcset="images/perm-thumbnail.webp" type="image/webp">
-    <img src="images/perm-thumbnail.jpg" alt="short permed hair" width="200" height="200">
-  </picture>
-</a><br>
+<div class="service-item">
 
-<a href="eventstyle.html">
-  <picture>
-    <source srcset="images/event-style-thumbnail.webp" type="image/webp">
-    <img src="images/event-style-thumbnail.jpg" alt="women's styled hair in curls" width="200" height="200">
-  </picture>
-</a><br>
+  <a href="customcolor.html">
+    <picture>
+      <source srcset="images/dimensional-golden-copper-thumbnail.webp" type="image/webp">
+      <img src="images/dimensional-golden-copper-thumbnail.jpg" alt="dimensional golden copper hair color" width="200" height="200">
+    </picture>
+  </a>
 
-<a href="hairanalysis.html">
-  <picture>
-    <source srcset="images/dimensional-blonde-thumbnail.webp" type="image/webp">
-    <img src="images/dimensional-blonde-thumbnail.jpg" alt="dimensional blonde color" width="200" height="200">
-  </picture>
-</a><br>
+  <div class="service-description">
+    <h3><a href="customcolor.html">Custom Color</a></h3>
+    <p>Customized color designed to add dimension, richness, and beautiful, natural-looking results.</p>
+  </div>
+
+</div>
+
+<div class="service-item">
+
+  <a href="textureperms.html">
+    <picture>
+      <source srcset="images/perm-thumbnail.webp" type="image/webp">
+      <img src="images/perm-thumbnail.jpg" alt="short permed hair" width="200" height="200">
+    </picture>
+  </a>
+
+  <div class="service-description">
+    <h3><a href="textureperms.html">Texture Perms</a></h3>
+    <p>Customized texture services that create beautiful movement, volume, and lasting style.</p>
+  </div>
+
+</div>
+
+<div class="service-item">
+
+  <a href="eventstyle.html">
+    <picture>
+      <source srcset="images/event-style-thumbnail.webp" type="image/webp">
+      <img src="images/event-style-thumbnail.jpg" alt="women's styled hair in curls" width="200" height="200">
+    </picture>
+  </a>
+
+  <div class="service-description">
+    <h3><a href="eventstyle.html">Event Styling</a></h3>
+    <p>Beautifully styled hair for special occasions, celebrations, and memorable moments.</p>
+  </div>
+
+</div>
+
+<div class="service-item">
+
+  <a href="hairanalysis.html">
+    <picture>
+      <source srcset="images/dimensional-blonde-thumbnail.webp" type="image/webp">
+      <img src="images/dimensional-blonde-thumbnail.jpg" alt="dimensional blonde hair color" width="200" height="200">
+    </picture>
+  </a>
+
+  <div class="service-description">
+   <h3><a href="hairanalysis.html">Hair Analysis</a></h3>
+    <p>A personalized look at your hair's condition, texture, and needs to help guide the right services and care.</p>
+  </div>
+
+
+
+</div> 
+</div> 
 
 
 
 
 
 <footer>
-<h3>Let's Connect!</h3>
- <ul>
-  <li><a href="https://www.instagram.com/FormeBeautyStudio2/">Instagram</a></li>
+<h3>Come Get Your Beauty! </h3>
+ <ul class="social-links">
+  <li><a href="https://www.instagram.com/FormeBeautyStudio2/" target="_blank">
+  <img src="Instagram_Glyph_Black.svg" alt="Instagram icon" width="32" height="32">
+  </a>
+  </li>
   <li><a href="https://www.google.com/search?q=Monica+Beauty+Orlando&stick=H4sIAAAAAAAA_-NgU1I1qLCwSDU3N042sDQ0MzdLNDW3MqiwtLBMMjVJNjQ3SDRIMTSxXMQq6pufl5mcqOCUmlhaUqngX5STmJeSDwDxgS_xQQAAAA&hl=en&mat=Cbp2KbHAlaNsElYBzAmVZmm-5W0XTpNEahb-WbsuCLrCEpa2s0ExgwL3a7J5B3_8U1hx2-gYIUFQAM5UpjJ46eJHc0P-DRuskv9JUl_VYT92BNFECnwXmuXHBtmCGWVrPg&authuser=1&ved=1t:350944" target="_blank">
-    Explore our Gallery & Google Updates</a></li>
+   <img src="google.svg" alt="Google Icon to Business Profile" width="32" height="32">
+    <span>Explore our Gallery &amp; Google Updates</span>
+   </a>
+   </li>
+  
 </ul>
 </footer>
 
