@@ -1,0 +1,136 @@
+html {
+  font-size: 100%;
+}
+
+body {
+  font-family: Georgia, serif;
+  font-size: 1rem;
+  line-height: 1.75;
+  margin: 0 15%;
+  background-color: #cdd7ae;
+  color: #333;
+}
+
+header {
+  margin-top: 0;
+  padding: 3em 1em 2em;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.25);
+}
+
+h1 {
+  font-family: "Julius Sans One", Verdana, sans-serif;
+  font-size: 2.5rem;
+  font-weight: 400;
+  color: #556b2f;
+  text-shadow: 1px 1px 2px firebrick;
+  text-align: center;
+}
+
+h2 {
+font-family: "Monda", sans-serif;
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: .5em;
+  color: teal;
+  text-align: center;
+}
+
+h3 {
+  color: #556b2f;
+}
+
+p {
+  font-family: Georgia, serif;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav a {
+  color: teal;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+a {
+  color: #556b2f;
+}
+
+a:hover {
+  color: teal;
+}
+dt {
+  font-weight: bold;
+  color: olivedrab;
+}
+
+strong {
+  font-style: italic;
+  opacity: 0.75;
+}
+
+dt strong {
+  color: orangered;
+}
+
+#info {
+  color: teal;
+  text-align: center;
+}
+
+#info p {
+  font-style: italic;
+}
+
+.price {
+  font-style: italic;
+  color: gray;
+}
+
+.label {
+  font-variant: small-caps;
+  font-style: normal;
+}
+
+p.warning,
+sup {
+  font-size: small;
+  color: orangered;
+}
+
+h2 + p {
+  text-align: center;
+  font-style: italic;
+}
+
+address {
+  font-style: normal;
+  text-align: center;
+}
+footer ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+footer {
+  text-align: center;
+}
+
+footer img {
+  vertical-align: middle;
+}
+
+body > p:last-child {
+  text-align: center;
+}
